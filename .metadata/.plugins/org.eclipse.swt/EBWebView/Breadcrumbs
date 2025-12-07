@@ -1,0 +1,85 @@
+0:31:02 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:31:02 Widget Closed: BrowserWidget
+0:31:02 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:31:02 Microsoft.Shutdown.OnWindowClosing
+0:31:02 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:31:02 Microsoft.Browser_Removed
+0:31:02 Microsoft.NewBrowser_Popup
+0:31:02 Microsoft.BrowserList.AddBrowser
+0:31:02 Browser6 Insert active Tab6 at 0
+0:31:02 Tab6 StartNav49 #auto_toplevel
+0:31:02 Tab6 StartNav50 #typed
+0:31:02 Tab6 FinishNav49
+0:31:02 Tab6 PageLoad
+0:31:02 Tab6 FinishNav50
+0:31:02 Tab6 PageLoad
+0:31:04 Tab6 StartNav51 #typed
+0:31:04 Tab6 FinishNav51
+0:31:04 Tab6 PageLoad
+0:31:06 Tab6 StartNav52 #typed
+0:31:06 Tab6 FinishNav52
+0:31:06 Tab6 PageLoad
+0:31:18 Tab4 StartNav53 #typed
+0:31:18 Tab4 FinishNav53
+0:31:18 Tab4 PageLoad
+0:31:22 Tab4 StartNav54 #typed
+0:31:22 Tab4 FinishNav54
+0:31:22 Tab4 PageLoad
+0:31:23 Tab4 StartNav55 #typed
+0:31:23 Tab4 FinishNav55
+0:31:23 Tab4 PageLoad
+0:31:27 Tab4 StartNav56 #typed
+0:31:27 Tab4 FinishNav56
+0:31:27 Tab4 PageLoad
+0:35:55 Tab4 StartNav57 #typed
+0:35:55 Tab4 FinishNav57
+0:35:55 Tab4 PageLoad
+0:36:25 Tab4 StartNav58 #typed
+0:36:25 Tab4 FinishNav58
+0:36:25 Tab4 PageLoad
+0:36:34 Tab6 StartNav59 #typed
+0:36:34 Tab6 FinishNav59
+0:36:34 Tab6 PageLoad
+0:36:36 Tab6 StartNav60 #typed
+0:36:36 Tab6 FinishNav60
+0:36:36 Tab6 PageLoad
+0:36:43 Tab6 StartNav61 #typed
+0:36:43 Tab6 FinishNav61
+0:36:43 Tab6 PageLoad
+0:36:46 Tab6 StartNav62 #typed
+0:36:46 Tab6 FinishNav62
+0:36:46 Tab6 PageLoad
+0:36:48 Tab6 StartNav63 #typed
+0:36:48 Tab6 FinishNav63
+0:36:48 Tab6 PageLoad
+0:36:51 Tab6 StartNav64 #typed
+0:36:51 Tab6 FinishNav64
+0:36:51 Tab6 PageLoad
+0:36:53 Tab6 StartNav65 #typed
+0:36:53 Tab6 FinishNav65
+0:36:53 Tab6 PageLoad
+0:37:06 Tab6 StartNav66 #typed
+0:37:06 Tab6 FinishNav66
+0:37:06 Tab6 PageLoad
+0:39:09 Tab6 StartNav67 #typed
+0:39:09 Tab6 FinishNav67
+0:39:09 Tab6 PageLoad
+0:41:22 Tab6 StartNav68 #typed
+0:41:22 Tab6 FinishNav68
+0:41:22 Tab6 PageLoad
+0:41:52 Tab6 StartNav69 #typed
+0:41:52 Tab6 FinishNav69
+0:41:52 Tab6 PageLoad
+0:41:55 Tab6 StartNav70 #typed
+0:41:55 Tab6 FinishNav70
+0:41:55 Tab6 PageLoad
+0:41:57 Tab6 StartNav71 #typed
+0:41:57 Tab6 FinishNav71
+0:41:57 Tab6 PageLoad
+0:42:01 Tab6 StartNav72 #typed
+0:42:01 Tab6 FinishNav72
+0:42:01 Tab6 PageLoad
+0:51:48 Tab6 StartNav73 #typed
+0:51:48 Tab6 FinishNav73
+0:51:48 Tab6 PageLoad
+0:52:17 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
